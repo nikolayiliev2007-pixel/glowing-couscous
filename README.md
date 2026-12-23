@@ -1,6 +1,17 @@
 # glowing-couscous
 Conways game of Life project
 
+## Python environment
+
+Create and activate a project-local virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install project dependencies with `python -m pip install <package>` as needed.
+
 
 Modifications:
 1.When cells are made the surrounding don't dissapear (more cells)
